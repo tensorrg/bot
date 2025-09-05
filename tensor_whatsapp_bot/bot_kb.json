@@ -1,0 +1,122 @@
+{
+  "en": [
+    {
+      "intent": "greeting",
+      "triggers": [
+        "hi",
+        "hello",
+        "hey"
+      ],
+      "reply": "Hi! I’m your assistant. You can ask about services, insurance, hours, or type 'book' to schedule."
+    },
+    {
+      "intent": "services",
+      "triggers": [
+        "services",
+        "what do you do",
+        "price",
+        "prices",
+        "treatments"
+      ],
+      "reply": "We offer: Chatbots, Voice Agents, App Development. Want to book now?",
+      "interactive": {
+        "type": "button",
+        "buttons": [
+          {
+            "id": "book_now",
+            "title": "Book"
+          },
+          {
+            "id": "talk_human",
+            "title": "Talk to Staff"
+          }
+        ]
+      }
+    },
+    {
+      "intent": "book",
+      "triggers": [
+        "book",
+        "booking",
+        "appointment",
+        "schedule"
+      ],
+      "reply": "Tap to book now:",
+      "interactive": {
+        "type": "button",
+        "buttons": [
+          {
+            "id": "book_now",
+            "title": "Book Appointment"
+          },
+          {
+            "id": "talk_human",
+            "title": "Talk to Staff"
+          }
+        ]
+      }
+    },
+    {
+      "intent": "hours",
+      "triggers": [
+        "hours",
+        "timing",
+        "open",
+        "close",
+        "opening time",
+        "closing time"
+      ],
+      "reply": "Hours: Sat–Thu 9am–9pm; Fri 2pm–9pm. Last appointment 30 mins before closing."
+    },
+    {
+      "intent": "location",
+      "triggers": [
+        "location",
+        "address",
+        "where are you",
+        "map",
+        "maps"
+      ],
+      "reply": "Al Wasl Rd, Jumeirah 2, Dubai. Free parking onsite."
+    },
+    {
+      "intent": "fallback",
+      "triggers": [],
+      "reply": "I didn’t catch that. Try: services / hours / location — or type 'agent' to talk to a human."
+    }
+  ],
+  "ar": [
+    {
+      "intent": "greeting",
+      "triggers": [
+        "مرحبا",
+        "هلا",
+        "السلام عليكم"
+      ],
+      "reply": "أهلاً! اسأل عن الخدمات، التأمين، ساعات العمل، أو اكتب 'احجز'."
+    },
+    {
+      "intent": "book",
+      "triggers": [
+        "احجز",
+        "حجز",
+        "موعد",
+        "جدول"
+      ],
+      "reply": "اضغط للحجز الآن:",
+      "interactive": {
+        "type": "button",
+        "buttons": [
+          {
+            "id": "book_now",
+            "title": "احجز موعد"
+          },
+          {
+            "id": "talk_human",
+            "title": "تحدث مع موظف"
+          }
+        ]
+      }
+    }
+  ]
+}
